@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marla to Kanal, Square Feet and Acre Converter Pakistan | Calcora</title>
+<meta name="description" content="Convert marla, kanal, acre, square feet, square yards and square metres. Choose 272.25 or 225 sq ft marla. Free land area converter for Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Calc<span>ora</span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="salary-tax-calculator.html">Salary tax</a><a href="electricity-unit-calculator.html">Electricity</a><a href="gold-tola-calculator.html">Gold &amp; tola</a><a href="zakat-calculator.html">Zakat</a><a href="marla-kanal-converter.html" aria-current="page">Marla &amp; kanal</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="index.html">Home</a> / Marla and kanal</div>
+<h1>Marla and kanal converter</h1>
+<p class="lead">Convert plot and land sizes between marla, kanal, acre, square feet, square yards and square metres. Pick the marla size that your area uses.</p>
+
+<div class="panel">
+<div class="row3">
+<div class="field"><label for="v">Area</label><input id="v" type="number" inputmode="decimal" min="0" step="any" value="10"></div>
+<div class="field"><label for="f">Unit</label><select id="f"><option value="marla">Marla</option><option value="kanal">Kanal</option><option value="acre">Acre</option><option value="sqft">Square feet</option><option value="sqyd">Square yards</option><option value="sqm">Square metres</option></select></div>
+<div class="field"><label for="ms">Size of 1 marla</label><select id="ms"><option value="272.25">272.25 sq ft (standard)</option><option value="225">225 sq ft (some housing societies)</option></select></div>
+</div>
+</div>
+
+<div class="slab" aria-live="polite">
+<div class="lbl">Your area equals</div>
+<div class="big" id="top">0 marla</div>
+</div>
+<div class="scroll" style="margin-top:14px"><table id="t"><thead><tr><th>Unit</th><th class="n">Area</th></tr></thead><tbody></tbody></table></div>
+
+<div class="prose">
+<h2>How marla and kanal are defined</h2>
+<p>A marla is a traditional unit of land used in Pakistan and India. By the standard revenue measure, one marla is 272.25 square feet, which is 30.25 square yards. A kanal is 20 marla, so one kanal is 5,445 square feet, and an acre is 8 kanal.</p>
+<p>Some private housing societies and developers use a marla of 225 square feet, so a 5 marla plot there is smaller than a standard 5 marla plot. Always check which measure your documents use before you compare plots or prices.</p>
+<div class="scroll"><table><thead><tr><th>Unit</th><th class="n">Square feet (standard marla)</th></tr></thead><tbody>
+<tr><td>1 marla</td><td class="n">272.25</td></tr>
+<tr><td>5 marla</td><td class="n">1,361.25</td></tr>
+<tr><td>10 marla</td><td class="n">2,722.50</td></tr>
+<tr><td>1 kanal (20 marla)</td><td class="n">5,445</td></tr>
+<tr><td>1 acre (8 kanal)</td><td class="n">43,560</td></tr>
+</tbody></table></div>
+<h2>Common questions</h2>
+<details><summary>How many square feet are in a marla?</summary><p>272.25 square feet by the standard measure. Some societies use 225 square feet.</p></details>
+<details><summary>How many marla are in a kanal?</summary><p>One kanal equals 20 marla.</p></details>
+<details><summary>How many square yards are in a marla?</summary><p>One standard marla is 30.25 square yards.</p></details>
+<p class="note">Check the measure stated in your property documents or with the local revenue office before a purchase. Last updated December 2026.</p>
+</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<div>&copy; 2026 Calcora. Free calculators for Pakistan.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="privacy-policy.html">Privacy policy</a> &nbsp; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+function mm(){
+  var M=+document.getElementById('ms').value;
+  var F={sqft:1,sqyd:9,sqm:10.7639104167,marla:M,kanal:20*M,acre:43560};
+  var from=document.getElementById('f').value,sq=num('v')*F[from];
+  var L=[['Marla','marla'],['Kanal','kanal'],['Acre','acre'],['Square feet','sqft'],['Square yards','sqyd'],['Square metres','sqm']];
+  document.querySelector('#t tbody').innerHTML=L.map(function(x){return'<tr><td>'+x[0]+'</td><td class="n">'+fmt(sq/F[x[1]],3)+'</td></tr>';}).join('');
+  document.getElementById('top').textContent=fmt(sq/F.marla,2)+' marla';
+}
+['v','f','ms'].forEach(function(id){document.getElementById(id).addEventListener('input',mm);});
+mm();
+
+</script>
+</body>
+</html>

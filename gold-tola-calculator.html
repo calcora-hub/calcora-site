@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Calculator Pakistan: Tola, Masha, Ratti to Gram and Value by Karat | Calcora</title>
+<meta name="description" content="Convert gold between tola, masha, ratti and grams and calculate its value for 24, 22, 21 and 18 karat using today's price per tola. Free Pakistan gold calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Calc<span>ora</span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="salary-tax-calculator.html">Salary tax</a><a href="electricity-unit-calculator.html">Electricity</a><a href="gold-tola-calculator.html" aria-current="page">Gold &amp; tola</a><a href="zakat-calculator.html">Zakat</a><a href="marla-kanal-converter.html">Marla &amp; kanal</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="index.html">Home</a> / Gold and tola</div>
+<h1>Gold and tola calculator</h1>
+<p class="lead">Convert gold weight between tola, masha, ratti and grams, then work out its value by karat from today's price per tola.</p>
+
+<div class="panel">
+<div class="row3">
+<div class="field"><label for="w">Weight</label><input id="w" type="number" inputmode="decimal" min="0" step="any" value="2.5"></div>
+<div class="field"><label for="u">Unit</label><select id="u"><option value="tola">Tola</option><option value="masha">Masha</option><option value="ratti">Ratti</option><option value="gram">Gram</option></select></div>
+<div class="field"><label for="k">Purity (karat)</label><select id="k"><option value="24">24 karat (pure)</option><option value="22" selected>22 karat</option><option value="21">21 karat</option><option value="18">18 karat</option></select></div>
+</div>
+<div class="field"><label for="p">Today's price of 24 karat gold per tola (Rs.)</label>
+<input id="p" type="number" inputmode="numeric" min="0" value="0">
+<div class="hint">Enter the current rate from a trusted sarafa or gold rate source. The value below updates as you type.</div></div>
+</div>
+
+<div class="slab" aria-live="polite">
+<div class="lbl">Estimated value of your gold</div>
+<div class="big" id="val">Rs. 0</div>
+<dl>
+<dt>Pure gold content</dt><dd id="pure">0 g</dd>
+<dt>Value of 1 gram at this karat</dt><dd id="pg">Rs. 0</dd>
+</dl>
+</div>
+
+<h2>Weight in every unit</h2>
+<div class="scroll"><table id="conv"><thead><tr><th>Unit</th><th class="n">Your weight</th></tr></thead><tbody></tbody></table></div>
+
+<div class="prose">
+<h2>Tola, masha and ratti explained</h2>
+<p>In Pakistan gold is sold by the tola. One tola is 11.664 grams. A tola is divided into 12 masha, and each masha is divided into 8 ratti, so one tola equals 96 ratti. One masha is about 0.972 grams and one ratti is about 0.1215 grams.</p>
+<div class="scroll"><table><thead><tr><th>Unit</th><th class="n">In grams</th><th class="n">In tola</th></tr></thead><tbody>
+<tr><td>1 tola</td><td class="n">11.664</td><td class="n">1</td></tr>
+<tr><td>1 masha</td><td class="n">0.972</td><td class="n">0.0833</td></tr>
+<tr><td>1 ratti</td><td class="n">0.1215</td><td class="n">0.0104</td></tr>
+<tr><td>1 gram</td><td class="n">1</td><td class="n">0.0857</td></tr>
+</tbody></table></div>
+<h2>How the value is worked out</h2>
+<p>Pure 24 karat gold is the base price. A lower karat contains less pure gold: 22 karat is 22 parts gold in 24, which is about 91.7%, 21 karat is 87.5% and 18 karat is 75%. The calculator multiplies your weight by the 24 karat price and by that purity share.</p>
+<p>Jewellery shops also add making charges and may deduct wastage, so what a shop offers you will differ from the raw gold value shown here.</p>
+<h2>Common questions</h2>
+<details><summary>How many grams are in 1 tola?</summary><p>One tola is 11.664 grams in Pakistan.</p></details>
+<details><summary>How many tola is 10 grams?</summary><p>Ten grams is about 0.857 tola.</p></details>
+<details><summary>Why is the gold price not filled in for me?</summary><p>The price changes through the day, so you type in the current rate yourself. This keeps the result matching the rate you were actually quoted.</p></details>
+<p class="note">Values are estimates for planning. Shops apply making charges, wastage and their own buying rates. Last updated December 2026.</p>
+</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<div>&copy; 2026 Calcora. Free calculators for Pakistan.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="privacy-policy.html">Privacy policy</a> &nbsp; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+var G={tola:11.664,masha:11.664/12,ratti:11.664/96,gram:1};
+function g(){
+  var w=num('w'),u=document.getElementById('u').value,k=+document.getElementById('k').value,p=num('p');
+  var grams=w*G[u],tola=grams/11.664,pure=grams*k/24;
+  var value=tola*p*(k/24);
+  document.getElementById('val').textContent=rs(value);
+  document.getElementById('pure').textContent=fmt(pure,3)+' g';
+  document.getElementById('pg').textContent=rs(p/11.664*(k/24));
+  var names=[['Tola',tola],['Masha',grams/G.masha],['Ratti',grams/G.ratti],['Gram',grams]];
+  document.querySelector('#conv tbody').innerHTML=names.map(function(n){return'<tr><td>'+n[0]+'</td><td class="n">'+fmt(n[1],3)+'</td></tr>';}).join('');
+}
+['w','u','k','p'].forEach(function(id){document.getElementById(id).addEventListener('input',g);});
+g();
+
+</script>
+</body>
+</html>

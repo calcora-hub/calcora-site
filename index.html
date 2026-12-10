@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcora: Free Pakistan Calculators for Salary Tax, Electricity, Gold, Zakat and Marla</title>
+<meta name="description" content="Free Pakistan calculators: salary tax 2026-27, electricity units, gold in tola, zakat and marla to kanal converter. Fast, private and mobile friendly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Calc<span>ora</span></a>
+<nav class="main" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="salary-tax-calculator.html">Salary tax</a><a href="electricity-unit-calculator.html">Electricity</a><a href="gold-tola-calculator.html">Gold &amp; tola</a><a href="zakat-calculator.html">Zakat</a><a href="marla-kanal-converter.html">Marla &amp; kanal</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<section class="hero">
+<div>
+<h1>Everyday calculations for Pakistan, answered in seconds.</h1>
+<p class="lead">Salary tax, electricity cost, gold in tola, zakat and plot sizes in marla and kanal. Free, fast on your phone, and no sign-up.</p>
+<p><a class="btn" href="salary-tax-calculator.html">Open the salary tax calculator</a></p>
+</div>
+<div class="panel">
+<h2 style="font-size:1.2rem">Quick check: your monthly tax</h2>
+<div class="field"><label for="q">Monthly salary (Rs.)</label>
+<input id="q" type="number" inputmode="numeric" min="0" value="150000"></div>
+<div class="slab"><div class="lbl">Income tax each month (FY 2026-27)</div>
+<div class="big" id="qm">Rs. 0</div>
+<dl><dt>Take-home pay</dt><dd id="qn">Rs. 0</dd><dt>Yearly tax</dt><dd id="qy">Rs. 0</dd></dl></div>
+</div>
+</section>
+
+<h2>All calculators</h2>
+<ul class="tools">
+<li><a href="salary-tax-calculator.html"><strong>Salary tax calculator</strong><span>Monthly and yearly income tax and take-home pay under the FY 2026-27 salaried slabs, with a band-by-band breakdown.</span></a></li>
+<li><a href="electricity-unit-calculator.html"><strong>Electricity unit calculator</strong><span>Add your appliances, hours and your per-unit rate to see monthly units (kWh) and what each appliance costs you.</span></a></li>
+<li><a href="gold-tola-calculator.html"><strong>Gold and tola calculator</strong><span>Convert between tola, masha, ratti and grams, and value your gold by karat from today's price per tola.</span></a></li>
+<li><a href="zakat-calculator.html"><strong>Zakat calculator</strong><span>Add up cash, gold, silver, stock and savings, subtract debts, and check against nisab to see what zakat is due.</span></a></li>
+<li><a href="marla-kanal-converter.html"><strong>Marla and kanal converter</strong><span>Convert plot sizes between marla, kanal, acre, square feet, square yards and square metres.</span></a></li>
+</ul>
+
+<h2>How Calcora works</h2>
+<p>Every calculator runs inside your browser. The numbers you type stay on your device and are not sent to us. Where a figure changes often, such as the gold price or your electricity rate per unit, you enter it yourself so the result always matches today's value.</p>
+<p>Tax slabs and unit definitions follow official sources and are explained on each page. Results are estimates to help you plan, so check important figures with FBR, your electricity company or a qualified adviser.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<div>&copy; 2026 Calcora. Free calculators for Pakistan.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="privacy-policy.html">Privacy policy</a> &nbsp; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+function q(){var m=num('q'),a=m*12,t=salaryTax(a);
+document.getElementById('qm').textContent=rs(t/12);
+document.getElementById('qn').textContent=rs(m-t/12);
+document.getElementById('qy').textContent=rs(t);}
+document.getElementById('q').addEventListener('input',q);q();
+
+</script>
+</body>
+</html>

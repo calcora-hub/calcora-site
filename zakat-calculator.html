@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zakat Calculator Pakistan: Nisab, Gold, Silver and Cash | Calcora</title>
+<meta name="description" content="Calculate zakat on cash, savings, gold, silver and business stock. Check nisab using today's silver or gold price per tola. Free Pakistan zakat calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Calc<span>ora</span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="salary-tax-calculator.html">Salary tax</a><a href="electricity-unit-calculator.html">Electricity</a><a href="gold-tola-calculator.html">Gold &amp; tola</a><a href="zakat-calculator.html" aria-current="page">Zakat</a><a href="marla-kanal-converter.html">Marla &amp; kanal</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="index.html">Home</a> / Zakat</div>
+<h1>Zakat calculator</h1>
+<p class="lead">Add up your wealth, subtract what you owe, and see whether zakat is due and how much. Zakat is 2.5% of net wealth held above the nisab for a full lunar year.</p>
+
+<div class="panel">
+<h3 style="margin-top:0">Your assets (Rs.)</h3>
+<div class="row">
+<div class="field"><label for="a1">Cash in hand</label><input id="a1" type="number" inputmode="numeric" min="0" value="0"></div>
+<div class="field"><label for="a2">Bank accounts and savings</label><input id="a2" type="number" inputmode="numeric" min="0" value="0"></div>
+<div class="field"><label for="a3">Gold: weight in tola</label><input id="a3" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
+<div class="field"><label for="a4">Silver: weight in tola</label><input id="a4" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
+<div class="field"><label for="a5">Business stock and trade goods</label><input id="a5" type="number" inputmode="numeric" min="0" value="0"></div>
+<div class="field"><label for="a6">Money owed to you (likely to be paid)</label><input id="a6" type="number" inputmode="numeric" min="0" value="0"></div>
+<div class="field"><label for="a7">Investments, committees and other</label><input id="a7" type="number" inputmode="numeric" min="0" value="0"></div>
+</div>
+<h3>Debts due now (Rs.)</h3>
+<div class="field"><label for="d1">Loans, bills and other debts you must pay</label><input id="d1" type="number" inputmode="numeric" min="0" value="0"></div>
+<h3>Today's metal prices (Rs. per tola)</h3>
+<div class="row">
+<div class="field"><label for="pg">Gold price per tola</label><input id="pg" type="number" inputmode="numeric" min="0" value="0"></div>
+<div class="field"><label for="ps">Silver price per tola</label><input id="ps" type="number" inputmode="numeric" min="0" value="0"></div>
+</div>
+<div class="field"><label for="nb">Calculate nisab using</label>
+<select id="nb"><option value="s">Silver (52.5 tola) - lower threshold, commonly used</option><option value="g">Gold (7.5 tola)</option></select></div>
+</div>
+
+<div class="slab" aria-live="polite">
+<div class="lbl" id="status">Enter your details above</div>
+<div class="big" id="zk">Rs. 0</div>
+<dl>
+<dt>Total assets</dt><dd id="ta">Rs. 0</dd>
+<dt>Net wealth after debts</dt><dd id="nw">Rs. 0</dd>
+<dt>Nisab threshold</dt><dd id="ns">Rs. 0</dd>
+</dl>
+</div>
+
+<div class="prose">
+<h2>What is nisab?</h2>
+<p>Nisab is the minimum amount of wealth above which zakat becomes due. It is set as the value of 7.5 tola of gold (87.48 grams) or 52.5 tola of silver (612.36 grams). Because silver costs less, the silver nisab is lower, and many scholars and institutions use it so that more people who can give do give. Enter today's price and choose the basis your scholar or institution follows.</p>
+<h2>What counts toward zakat</h2>
+<ul>
+<li>Cash, bank balances and savings you have held for a full lunar year.</li>
+<li>Gold and silver, including jewellery, valued at current prices.</li>
+<li>Trade goods and business stock, valued at market price.</li>
+<li>Money owed to you that you expect to receive.</li>
+</ul>
+<p>Items for personal use, such as your home, car, clothes and household furniture, do not count.</p>
+<h2>Common questions</h2>
+<details><summary>What percentage is zakat?</summary><p>Zakat is 2.5% of your net zakatable wealth, which is one-fortieth.</p></details>
+<details><summary>Do I pay if my wealth is below nisab?</summary><p>No. Zakat is due only when your net wealth is at or above the nisab and has been held for a full lunar year.</p></details>
+<details><summary>Is the 2.5% bank deduction the same thing?</summary><p>In Pakistan banks deduct zakat from eligible savings on the first of Ramadan for those who are not exempt. Count what was deducted as already paid when you work out your total.</p></details>
+<p class="note">This is a planning tool, not a religious ruling. Different schools of thought differ on some points such as jewellery and nisab. Please confirm with a qualified scholar. Last updated December 2026.</p>
+</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<div>&copy; 2026 Calcora. Free calculators for Pakistan.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="privacy-policy.html">Privacy policy</a> &nbsp; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+function z(){
+  var gold=num('a3')*num('pg'),silver=num('a4')*num('ps');
+  var assets=num('a1')+num('a2')+gold+silver+num('a5')+num('a6')+num('a7');
+  var net=Math.max(0,assets-num('d1'));
+  var basis=document.getElementById('nb').value;
+  var nisab=(basis==='s')?52.5*num('ps'):7.5*num('pg');
+  document.getElementById('ta').textContent=rs(assets);
+  document.getElementById('nw').textContent=rs(net);
+  document.getElementById('ns').textContent=nisab>0?rs(nisab):'Enter the metal price';
+  var st=document.getElementById('status'),out=document.getElementById('zk');
+  if(nisab<=0){st.textContent='Enter the metal price to find nisab';out.textContent='Rs. 0';return;}
+  if(net>=nisab){st.textContent='Zakat due on your wealth';out.textContent=rs(net*0.025);}
+  else{st.textContent='Below nisab: no zakat due';out.textContent='Rs. 0';}
+}
+document.querySelectorAll('.panel input,.panel select').forEach(function(e){e.addEventListener('input',z);});
+z();
+
+</script>
+</body>
+</html>

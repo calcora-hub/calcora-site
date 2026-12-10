@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electricity Unit Calculator Pakistan: kWh and Monthly Bill Estimator | Calcora</title>
+<meta name="description" content="Estimate how many electricity units (kWh) your appliances use and what they cost each month. Enter your own per-unit rate. Free calculator for Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Calc<span>ora</span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="salary-tax-calculator.html">Salary tax</a><a href="electricity-unit-calculator.html" aria-current="page">Electricity</a><a href="gold-tola-calculator.html">Gold &amp; tola</a><a href="zakat-calculator.html">Zakat</a><a href="marla-kanal-converter.html">Marla &amp; kanal</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="index.html">Home</a> / Electricity</div>
+<h1>Electricity unit calculator</h1>
+<p class="lead">See how many units (kWh) your appliances use in a month and what they add to your bill. Enter the per-unit rate from your own electricity bill for an accurate cost.</p>
+
+<div class="panel">
+<div class="row3">
+<div class="field"><label for="rate">Your rate per unit (Rs.)</label><input id="rate" type="number" inputmode="decimal" min="0" value="40">
+<div class="hint">Take this from your bill. Rates differ by slab and company.</div></div>
+<div class="field"><label for="tax">Extra taxes and charges (%)</label><input id="tax" type="number" inputmode="decimal" min="0" value="0">
+<div class="hint">Optional. Add GST or other charges as a percentage.</div></div>
+<div class="field"><label for="days">Days in month</label><input id="days" type="number" inputmode="numeric" min="1" max="31" value="30"></div>
+</div>
+<h3 style="margin-top:.4em">Your appliances</h3>
+<div id="rows"></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+<select id="preset" style="max-width:260px" aria-label="Add an appliance"></select>
+<button class="btn ghost" type="button" id="add">Add appliance</button>
+</div>
+</div>
+
+<div class="slab" aria-live="polite">
+<div class="lbl">Estimated cost for the month</div>
+<div class="big" id="tc">Rs. 0</div>
+<dl>
+<dt>Total units used</dt><dd id="tu">0 kWh</dd>
+<dt>Cost before extra charges</dt><dd id="tb">Rs. 0</dd>
+<dt>Cost per day</dt><dd id="td">Rs. 0</dd>
+</dl>
+</div>
+
+<div class="prose">
+<h2>How electricity units are calculated</h2>
+<p>One unit on your bill is one kilowatt-hour (kWh): a device using 1,000 watts for one hour. To find the units an appliance uses, multiply its power in watts by the hours it runs, then divide by 1,000.</p>
+<p>For example, a 75 W fan running 10 hours a day uses 0.75 units a day, which is 22.5 units over 30 days. At Rs. 40 a unit that is about Rs. 900 a month.</p>
+<h2>Typical appliance wattage</h2>
+<p>The presets use common typical values. Check the label on your own appliance because models and efficiency vary a lot, especially air conditioners and refrigerators.</p>
+<div class="scroll"><table><thead><tr><th>Appliance</th><th class="n">Typical watts</th></tr></thead><tbody>
+<tr><td>LED bulb</td><td class="n">10</td></tr><tr><td>Ceiling fan</td><td class="n">75</td></tr><tr><td>Laptop</td><td class="n">60</td></tr><tr><td>LED television</td><td class="n">100</td></tr><tr><td>Refrigerator (average use)</td><td class="n">150</td></tr><tr><td>Washing machine</td><td class="n">400</td></tr><tr><td>Water pump (1 hp)</td><td class="n">750</td></tr><tr><td>Electric iron</td><td class="n">1,000</td></tr><tr><td>Air conditioner (1.5 ton)</td><td class="n">1,500</td></tr>
+</tbody></table></div>
+<h2>Ways to lower your bill</h2>
+<ul>
+<li>Run the biggest loads, like air conditioners and irons, for fewer hours. They usually decide your bill.</li>
+<li>Replace old bulbs with LED and old fans with efficient ones.</li>
+<li>Set the air conditioner to 24 to 26 degrees instead of the lowest setting.</li>
+<li>Keep your total units within the lower slab where possible, since the rate per unit usually rises at higher slabs.</li>
+</ul>
+<h2>Common questions</h2>
+<details><summary>Why does my estimate differ from my actual bill?</summary><p>Your bill includes fuel price adjustments, taxes, fixed charges and slab rates that change from month to month. This calculator estimates the part caused by your appliances using the rate you enter.</p></details>
+<details><summary>Which rate per unit should I enter?</summary><p>Look at your latest bill for the rate that applies to your highest slab of units. If your bill total divided by total units is higher than the slab rate, use that average to include taxes.</p></details>
+<p class="note">Estimates only. Actual bills depend on your electricity company, tariff slabs, protected or unprotected status, and taxes. Last updated December 2026.</p>
+</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<div>&copy; 2026 Calcora. Free calculators for Pakistan.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="privacy-policy.html">Privacy policy</a> &nbsp; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+var PRESETS=[["LED bulb",10,1,6],["Ceiling fan",75,1,10],["Laptop",60,1,6],["LED television",100,1,4],["Refrigerator",150,1,24],["Washing machine",400,1,1],["Water pump (1 hp)",750,1,1],["Electric iron",1000,1,1],["Air conditioner (1.5 ton)",1500,1,8]];
+var rows=[{n:"Ceiling fan",w:75,q:3,h:10},{n:"LED bulb",w:10,q:6,h:6},{n:"Refrigerator",w:150,q:1,h:24}];
+var ps=document.getElementById('preset');
+ps.innerHTML='<option value="">Choose an appliance</option>'+PRESETS.map(function(p,i){return'<option value="'+i+'">'+p[0]+' ('+p[1]+' W)</option>';}).join('')+'<option value="c">Custom appliance</option>';
+function render(){
+  var h='';
+  rows.forEach(function(r,i){
+    h+='<div class="erow"><div class="nm"><label>Name</label><input data-i="'+i+'" data-k="n" value="'+r.n.replace(/"/g,'&quot;')+'"></div>'+
+    '<div><label>Watts</label><input type="number" min="0" inputmode="numeric" data-i="'+i+'" data-k="w" value="'+r.w+'"></div>'+
+    '<div><label>How many</label><input type="number" min="0" inputmode="numeric" data-i="'+i+'" data-k="q" value="'+r.q+'"></div>'+
+    '<div><label>Hours per day</label><input type="number" min="0" max="24" step="0.5" inputmode="decimal" data-i="'+i+'" data-k="h" value="'+r.h+'"></div>'+
+    '<button type="button" class="xbtn" data-del="'+i+'" aria-label="Remove '+r.n.replace(/"/g,'')+'">Remove</button></div>';
+  });
+  document.getElementById('rows').innerHTML=h||'<p class="hint">No appliances yet. Add one below.</p>';
+  total();
+}
+function total(){
+  var days=num('days')||30,rate=num('rate'),tax=num('tax');
+  var kwh=0;rows.forEach(function(r){kwh+=(r.w*r.q*r.h/1000)*days;});
+  var base=kwh*rate,all=base*(1+tax/100);
+  document.getElementById('tu').textContent=fmt(kwh,1)+' kWh';
+  document.getElementById('tb').textContent=rs(base);
+  document.getElementById('tc').textContent=rs(all);
+  document.getElementById('td').textContent=rs(all/days);
+}
+document.getElementById('rows').addEventListener('input',function(e){
+  var t=e.target,i=t.getAttribute('data-i'),k=t.getAttribute('data-k');if(i===null)return;
+  rows[i][k]=(k==='n')?t.value:(parseFloat(t.value)||0);total();
+});
+document.getElementById('rows').addEventListener('click',function(e){
+  var d=e.target.getAttribute('data-del');if(d===null)return;rows.splice(+d,1);render();
+});
+document.getElementById('add').addEventListener('click',function(){
+  var v=ps.value;if(v==='')return;
+  if(v==='c')rows.push({n:'My appliance',w:100,q:1,h:1});
+  else{var p=PRESETS[+v];rows.push({n:p[0],w:p[1],q:1,h:p[3]});}
+  ps.value='';render();
+});
+['rate','tax','days'].forEach(function(id){document.getElementById(id).addEventListener('input',total);});
+render();
+
+</script>
+</body>
+</html>
