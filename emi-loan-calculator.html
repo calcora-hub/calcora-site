@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan and EMI Calculator Pakistan: Monthly Instalment and Markup | Calcora</title>
+<meta name="description" content="Free EMI calculator for car, house, bike and personal loans. See monthly instalment, total markup and a yearly schedule using your bank's rate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Calc<span>ora</span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="index.html">Home</a> / Loan and EMI</div>
+<h1>Loan and EMI calculator</h1>
+<p class="lead">Find your monthly instalment, total markup (interest) and a year-by-year schedule for a car, house, bike or personal loan. Enter the rate your bank quotes you.</p>
+<div class="panel"><div class="row3">
+<div class="field"><label for="p">Loan amount (Rs.)</label><input id="p" type="number" inputmode="numeric" min="0" value="1000000"></div>
+<div class="field"><label for="r">Yearly rate or markup (%)</label><input id="r" type="number" inputmode="decimal" step="0.01" min="0" value="15"></div>
+<div class="field"><label for="n">Period</label><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input id="n" type="number" inputmode="numeric" min="1" value="5" aria-label="Period"><select id="u" aria-label="Period unit"><option value="y">Years</option><option value="m">Months</option></select></div></div>
+</div></div>
+<div class="slab" aria-live="polite"><div class="lbl">Monthly instalment (EMI)</div><div class="big" id="e">Rs. 0</div>
+<dl><dt>Total markup paid</dt><dd id="ti">Rs. 0</dd><dt>Total amount paid</dt><dd id="tp">Rs. 0</dd><dt>Number of instalments</dt><dd id="nm">0</dd></dl></div>
+<h2>Year-by-year schedule</h2>
+<div class="scroll"><table id="sc"><thead><tr><th>Year</th><th class="n">Paid</th><th class="n">Principal</th><th class="n">Markup</th><th class="n">Balance</th></tr></thead><tbody></tbody></table></div>
+<div class="prose">
+<h2>The EMI formula</h2>
+<p>EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), where P is the loan amount, r is the monthly rate (yearly rate divided by 12 and by 100) and n is the number of monthly instalments. Early instalments are mostly markup and later ones are mostly principal, which is why the balance falls slowly at first.</p>
+<h2>Example</h2>
+<p>A loan of Rs. 1,000,000 at 15% a year for 5 years has an EMI of about Rs. 23,790. Over 60 months you pay roughly Rs. 1,427,000 in total, so about Rs. 427,000 is markup.</p>
+<h2>Common questions</h2>
+<details><summary>Does this work for Islamic bank financing?</summary><p>Islamic banks quote a profit or markup rate instead of interest. Enter that rate and the schedule is usually very close, but banks may use a different method, so ask for their instalment schedule.</p></details>
+<details><summary>Why is my bank's figure different?</summary><p>Banks add processing fees, insurance, takaful and other charges, and some use a flat rate on the starting amount. This calculator uses the standard reducing balance method.</p></details>
+<p class="note">For information only. Your bank's offer letter is the final word on your instalment. Last updated December 2026.</p>
+</div>
+<h2>More Calcora tools</h2><ul class="tools"><li><a href="salary-tax-calculator.html"><strong>Salary tax calculator</strong><span>Monthly and yearly income tax and take-home pay under the FY 2026-27 salaried slabs, with a band-by-band breakdown.</span></a></li><li><a href="electricity-unit-calculator.html"><strong>Electricity unit calculator</strong><span>Add your appliances, hours and your per-unit rate to see monthly units (kWh) and what each appliance costs you.</span></a></li><li><a href="gold-tola-calculator.html"><strong>Gold and tola calculator</strong><span>Convert between tola, masha, ratti and grams, and value your gold by karat from today's price per tola.</span></a></li><li><a href="zakat-calculator.html"><strong>Zakat calculator</strong><span>Add up cash, gold, silver, stock and savings, subtract debts, and check against nisab to see what zakat is due.</span></a></li><li><a href="marla-kanal-converter.html"><strong>Marla and kanal converter</strong><span>Convert plot sizes between marla, kanal, acre, square feet, square yards and square metres.</span></a></li><li><a href="image-compressor.html"><strong>Image compressor (reduce KB)</strong><span>Shrink a photo to 50 KB, 100 KB or any size you need for forms and job applications. Works on your device.</span></a></li><li><a href="photo-resizer.html"><strong>Passport photo resizer</strong><span>Crop and resize a photo to passport size, 2 x 2 inch or your own pixel size, ready for forms.</span></a></li><li><a href="age-calculator.html"><strong>Age calculator</strong><span>Your exact age in years, months and days, plus days until your next birthday.</span></a></li><li><a href="percentage-cgpa-calculator.html"><strong>Percentage and CGPA calculator</strong><span>Marks to percentage, CGPA to percentage, percentage change and X percent of Y.</span></a></li><li><a href="password-generator.html"><strong>Password generator</strong><span>Create strong random passwords right in your browser. Nothing is stored or sent.</span></a></li><li><a href="hijri-date-converter.html"><strong>Hijri date converter</strong><span>Convert Islamic (Hijri) dates to English dates and back.</span></a></li><li><a href="data-usage-calculator.html"><strong>Data usage and download time</strong><span>How long a file takes to download and how much data video streaming uses.</span></a></li></ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<div>&copy; 2026 Calcora. Free calculators for Pakistan.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="privacy-policy.html">Privacy policy</a> &nbsp; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+function c(){
+  var P=num('p'),ry=num('r'),n=num('n'),u=document.getElementById('u').value;
+  var N=Math.round(u==='y'?n*12:n);if(N<1)N=1;
+  var r=ry/1200,E=(r===0)?P/N:P*r*Math.pow(1+r,N)/(Math.pow(1+r,N)-1);
+  document.getElementById('e').textContent=rs(E);
+  document.getElementById('tp').textContent=rs(E*N);
+  document.getElementById('ti').textContent=rs(E*N-P);
+  document.getElementById('nm').textContent=N;
+  var bal=P,rows='',yp=0,yi=0,yr=0;
+  for(var m=1;m<=N;m++){
+    var i=bal*r,pr=E-i;bal=Math.max(0,bal-pr);yp+=E;yi+=i;yr+=pr;
+    if(m%12===0||m===N){rows+='<tr><td>'+Math.ceil(m/12)+'</td><td class="n">'+fmt(yp)+'</td><td class="n">'+fmt(yr)+'</td><td class="n">'+fmt(yi)+'</td><td class="n">'+fmt(bal)+'</td></tr>';yp=0;yi=0;yr=0;}
+  }
+  document.querySelector('#sc tbody').innerHTML=rows;
+}
+document.querySelectorAll('input,select').forEach(function(e){e.addEventListener('input',c);});c();
+
+</script>
+</body>
+</html>

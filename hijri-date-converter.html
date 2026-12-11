@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hijri Date Converter: Islamic Date to English Date (Pakistan) | Calcora</title>
+<meta name="description" content="Convert Hijri (Islamic) dates to Gregorian and back. Includes Pakistan moon-sighting adjustment. Free Islamic date converter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Calc<span>ora</span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="index.html">Home</a> / Hijri date converter</div>
+<h1>Hijri date converter: Islamic date to English date</h1>
+<p class="lead">Convert a Gregorian (English) date to the Islamic Hijri date, or a Hijri date back to Gregorian. You can match Pakistan's moon sighting, which usually follows Saudi Arabia by about a day.</p>
+<div class="panel">
+<div class="field"><label for="cal">Calendar</label><select id="cal"><option value="1">Pakistan (usually one day after Saudi Arabia)</option><option value="0">Saudi Umm al-Qura calendar</option></select></div>
+<h2 style="font-size:1.15rem;margin-top:.6em">English date to Hijri</h2>
+<div class="field"><label for="gd">English date</label><input id="gd" type="date"></div>
+<div class="slab"><div class="lbl">Hijri date</div><div class="big" id="hd" style="font-size:1.7rem">-</div></div>
+<h2 style="font-size:1.15rem;margin-top:1.2em">Hijri date to English</h2>
+<div class="row3">
+<div class="field"><label for="hy">Hijri year</label><input id="hy" type="number" min="1300" max="1600" value="1448"></div>
+<div class="field"><label for="hm">Month</label><select id="hm"></select></div>
+<div class="field"><label for="hdy">Day</label><input id="hdy" type="number" min="1" max="30" value="1"></div>
+</div>
+<div class="slab"><div class="lbl">English date</div><div class="big" id="gr" style="font-size:1.7rem">-</div></div>
+</div>
+<div class="prose">
+<h2>How the Hijri calendar works</h2>
+<p>The Islamic calendar is a lunar calendar with 12 months of 29 or 30 days, so a Hijri year is about 354 days, roughly 11 days shorter than an English year. That is why Ramadan and Eid move earlier each year. The months are Muharram, Safar, Rabi al-Awwal, Rabi al-Thani, Jumada al-Awwal, Jumada al-Thani, Rajab, Shaban, Ramadan, Shawwal, Dhu al-Qadah and Dhu al-Hijjah.</p>
+<h2>Why the date can differ by a day</h2>
+<p>In Pakistan a month begins when the new moon is sighted by the Central Ruet-e-Hilal Committee, while Saudi Arabia follows the Umm al-Qura calendar, which is calculated in advance. Pakistan's dates are often one day later. This converter estimates Pakistan's date by shifting the Saudi calendar by one day, but the actual date of a month start is announced after moon sighting, so confirm important dates such as Ramadan and Eid with the official announcement.</p>
+<h2>Common questions</h2>
+<details><summary>Is this the official date for Eid and Ramadan?</summary><p>No. It is an estimate. The official dates are announced by the Ruet-e-Hilal Committee after the moon is sighted.</p></details>
+</div>
+<h2>More Calcora tools</h2><ul class="tools"><li><a href="salary-tax-calculator.html"><strong>Salary tax calculator</strong><span>Monthly and yearly income tax and take-home pay under the FY 2026-27 salaried slabs, with a band-by-band breakdown.</span></a></li><li><a href="electricity-unit-calculator.html"><strong>Electricity unit calculator</strong><span>Add your appliances, hours and your per-unit rate to see monthly units (kWh) and what each appliance costs you.</span></a></li><li><a href="gold-tola-calculator.html"><strong>Gold and tola calculator</strong><span>Convert between tola, masha, ratti and grams, and value your gold by karat from today's price per tola.</span></a></li><li><a href="zakat-calculator.html"><strong>Zakat calculator</strong><span>Add up cash, gold, silver, stock and savings, subtract debts, and check against nisab to see what zakat is due.</span></a></li><li><a href="marla-kanal-converter.html"><strong>Marla and kanal converter</strong><span>Convert plot sizes between marla, kanal, acre, square feet, square yards and square metres.</span></a></li><li><a href="image-compressor.html"><strong>Image compressor (reduce KB)</strong><span>Shrink a photo to 50 KB, 100 KB or any size you need for forms and job applications. Works on your device.</span></a></li><li><a href="photo-resizer.html"><strong>Passport photo resizer</strong><span>Crop and resize a photo to passport size, 2 x 2 inch or your own pixel size, ready for forms.</span></a></li><li><a href="age-calculator.html"><strong>Age calculator</strong><span>Your exact age in years, months and days, plus days until your next birthday.</span></a></li><li><a href="percentage-cgpa-calculator.html"><strong>Percentage and CGPA calculator</strong><span>Marks to percentage, CGPA to percentage, percentage change and X percent of Y.</span></a></li><li><a href="emi-loan-calculator.html"><strong>Loan and EMI calculator</strong><span>Monthly instalment, total markup and a year-by-year schedule for any loan amount and rate.</span></a></li><li><a href="password-generator.html"><strong>Password generator</strong><span>Create strong random passwords right in your browser. Nothing is stored or sent.</span></a></li><li><a href="data-usage-calculator.html"><strong>Data usage and download time</strong><span>How long a file takes to download and how much data video streaming uses.</span></a></li></ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<div>&copy; 2026 Calcora. Free calculators for Pakistan.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="privacy-policy.html">Privacy policy</a> &nbsp; <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+var MN=['Muharram','Safar','Rabi al-Awwal','Rabi al-Thani','Jumada al-Awwal','Jumada al-Thani','Rajab','Shaban','Ramadan','Shawwal','Dhu al-Qadah','Dhu al-Hijjah'];
+document.getElementById('hm').innerHTML=MN.map(function(n,i){return'<option value="'+(i+1)+'">'+n+'</option>';}).join('');
+document.getElementById('hm').value='9';
+var F=null;try{F=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{day:'numeric',month:'numeric',year:'numeric',timeZone:'UTC'});}catch(e){}
+function toH(ms){var o={};F.formatToParts(new Date(ms)).forEach(function(x){o[x.type]=x.value;});return{y:parseInt(o.year,10),m:parseInt(o.month,10),d:parseInt(o.day,10)};}
+var gd=document.getElementById('gd');
+var t=new Date();gd.value=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
+var DAY=86400000;
+function shift(){return +document.getElementById('cal').value;}
+function a(){
+  if(!F){document.getElementById('hd').textContent='Your browser does not support this';return;}
+  if(!gd.value)return;var p=gd.value.split('-'),ms=Date.UTC(+p[0],+p[1]-1,+p[2])-shift()*DAY;
+  var h=toH(ms);if(isNaN(h.y)){document.getElementById('hd').textContent='Not available';return;}
+  document.getElementById('hd').textContent=h.d+' '+MN[h.m-1]+' '+h.y+' AH';
+}
+function b(){
+  if(!F)return;var y=num('hy'),m=+document.getElementById('hm').value,d=num('hdy');
+  var est=Math.floor(y*0.970229+621.5774),start=Date.UTC(est,0,1)-400*DAY,found=null;
+  for(var i=0;i<900;i++){var ms=start+i*DAY,h=toH(ms);if(h.y===y&&h.m===m&&h.d===d){found=ms;break;}}
+  var el=document.getElementById('gr');
+  if(found===null){el.textContent='Not found. Check the day (1 to 30).';return;}
+  var out=new Date(found+shift()*DAY);
+  el.textContent=out.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+}
+function all(){a();b();}
+['cal','gd','hy','hm','hdy'].forEach(function(id){document.getElementById(id).addEventListener('input',all);});
+all();
+
+</script>
+</body>
+</html>
