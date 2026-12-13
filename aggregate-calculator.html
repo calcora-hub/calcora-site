@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merit Aggregate Calculator Pakistan: MDCAT, NUST NET, ECAT | Calcora</title>
+<meta name="description" content="Calculate your admission aggregate for MDCAT (10/40/50), NUST NET (10/15/75), UET ECAT (17/50/33) or custom weights. Free and instant.">
+<meta name="theme-color" content="#0B6B4F">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-tool="aggregate-calculator.html">
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><span class="lg"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v6"/></svg></span><span>Calc<span class="o">ora</span></span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a></nav>
+</div></header>
+<main>
+<div class="wrap">
+<div class="crumbs"><a href="index.html">Home</a> / <a href="index.html#cat-study">Study &amp; Dates</a> / Merit aggregate calculator</div>
+<div class="th"><span class="ic" style="--c1:#FBBF24;--c2:#B45309;--fg:#fff"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3"/><path d="M12 13v4M8.5 20h7M10 17h4"/></svg></span><h1>Merit aggregate calculator: MDCAT, NUST, ECAT and custom</h1></div>
+<p class="lead">Enter your Matric, FSc and entry test marks to see your aggregate percentage. Pick a university formula or set your own weights.</p>
+<div class="panel">
+<div class="field"><label for="pre">Formula</label><select id="pre">
+<option value="10,40,50,180">MDCAT (MBBS/BDS): Matric 10%, FSc 40%, MDCAT 50%</option>
+<option value="10,15,75,200">NUST NET: Matric 10%, FSc 15%, NET 75%</option>
+<option value="17,50,33,400">UET ECAT: Matric 17%, FSc Part-I 50%, ECAT 33%</option>
+<option value="c">Custom weights</option></select></div>
+<div class="row3">
+<div class="field"><label for="w1">Matric weight (%)</label><input id="w1" type="number" inputmode="decimal" value="10"></div>
+<div class="field"><label for="w2">FSc weight (%)</label><input id="w2" type="number" inputmode="decimal" value="40"></div>
+<div class="field"><label for="w3">Test weight (%)</label><input id="w3" type="number" inputmode="decimal" value="50"></div>
+</div>
+<div class="row3">
+<div class="field"><label for="a1">Matric marks obtained</label><input id="a1" type="number" inputmode="decimal" value="1000"></div>
+<div class="field"><label for="a2">FSc marks obtained</label><input id="a2" type="number" inputmode="decimal" value="1000"></div>
+<div class="field"><label for="a3">Test marks obtained</label><input id="a3" type="number" inputmode="decimal" value="150"></div>
+</div>
+<div class="row3">
+<div class="field"><label for="t1">Matric total</label><input id="t1" type="number" inputmode="decimal" value="1100"></div>
+<div class="field"><label for="t2">FSc total</label><input id="t2" type="number" inputmode="decimal" value="1100"></div>
+<div class="field"><label for="t3">Test total</label><input id="t3" type="number" inputmode="decimal" value="180"></div>
+</div>
+<div class="hint">Use the totals printed on your own result cards. Boards use different totals, such as 1100, 1200 or 550 for FSc Part-I.</div>
+</div>
+<div class="slab" aria-live="polite"><div class="lbl">Your aggregate</div><div class="big" id="r">0%</div>
+<dl><dt>Matric part</dt><dd id="p1">0</dd><dt>FSc part</dt><dd id="p2">0</dd><dt>Test part</dt><dd id="p3">0</dd><dt>Weights add up to</dt><dd id="ws">0%</dd></dl></div>
+<div class="prose">
+<h2>The formula</h2>
+<p>Aggregate % = (Matric / Matric total x Matric weight) + (FSc / FSc total x FSc weight) + (Test / Test total x Test weight). Each part is first turned into a percentage of its own total, then multiplied by its weight.</p>
+<div class="scroll"><table><thead><tr><th>Admission</th><th class="n">Matric</th><th class="n">FSc</th><th class="n">Test</th></tr></thead><tbody>
+<tr><td>MDCAT (public medical colleges)</td><td class="n">10%</td><td class="n">40%</td><td class="n">50%</td></tr>
+<tr><td>NUST NET</td><td class="n">10%</td><td class="n">15%</td><td class="n">75%</td></tr>
+<tr><td>UET Lahore ECAT</td><td class="n">17%</td><td class="n">50% (Part-I)</td><td class="n">33%</td></tr>
+</tbody></table></div>
+<h2>Worked example (MDCAT)</h2>
+<p>Matric 1050/1100, FSc 1080/1200 and MDCAT 172/180 give 9.5455 + 36.0000 + 47.7778, so the aggregate is 93.3232%.</p>
+<h2>Common questions</h2>
+<details><summary>Is this the final merit?</summary><p>It is your aggregate percentage. The final merit position depends on all other applicants, reserved seats and the rules of your admission year.</p></details>
+<details><summary>My university is not listed.</summary><p>Choose Custom weights and type the percentages from your university's admission policy. Many universities use their own formula, so always check the current prospectus.</p></details>
+<p class="note">Formulas follow commonly published admission policies and can change each year. Confirm with the official admission notice before relying on the result. Last updated December 2026.</p>
+</div>
+<div class="share"><strong>Found this useful?</strong><a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a><button class="btn ghost" type="button" id="cl">Copy link</button></div><section class="more"><h2>More in Study &amp; Dates</h2><div class="apps"><a class="app" href="percentage-cgpa-calculator.html" data-s="percentage and cgpa calculator marks to percentage, cgpa to percentage and percentage change. marks gpa result grade matric inter" style="--c1:#818CF8;--c2:#4F46E5;--fg:#fff"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><strong>Percentage and CGPA calculator</strong><span class="d">Marks to percentage, CGPA to percentage and percentage change.</span></a><a class="app" href="age-calculator.html" data-s="age calculator exact age in years, months and days, and days to next birthday. umar birthday date of birth dob" style="--c1:#FB7185;--c2:#E11D48;--fg:#fff"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16v-7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2z"/><path d="M4 17c2 1.5 3 1.5 4 0s3-1.5 4 0 3 1.5 4 0 2-1.5 4 0"/><path d="M12 12V8.5"/><path d="M12 3c1 1.3 1 2.2 0 3-1-.8-1-1.7 0-3z"/></svg></span><strong>Age calculator</strong><span class="d">Exact age in years, months and days, and days to next birthday.</span></a><a class="app" href="hijri-date-converter.html" data-s="hijri date converter islamic dates to english dates and back, with pakistan moon sighting. islamic calendar eid ramadan tareekh qamri" style="--c1:#22D3EE;--c2:#0E7490;--fg:#fff"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14.5A8 8 0 1 1 9.5 5a6.3 6.3 0 0 0 9.5 9.5z"/><path d="M17.5 4l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7z"/></svg></span><strong>Hijri date converter</strong><span class="d">Islamic dates to English dates and back, with Pakistan moon sighting.</span></a></div><h2>Other tools</h2><div class="chips"><a class="chip" style="--c1:#22C55E;--c2:#15803D;--fg:#fff" href="salary-tax-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v.01M18 14.5v.01"/></svg>Salary tax calculator</a><a class="chip" style="--c1:#3B82F6;--c2:#1D4ED8;--fg:#fff" href="emi-loan-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20.5h18"/></svg>Loan and EMI calculator</a><a class="chip" style="--c1:#14B8A6;--c2:#0F766E;--fg:#fff" href="zakat-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Zakat calculator</a><a class="chip" style="--c1:#FBBF24;--c2:#D97706;--fg:#fff" href="gold-tola-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20l1.6-4.5h6.8L12 20z"/><path d="M12 20l1.6-4.5h6.8L22 20z"/><path d="M7 15.5L8.6 11h6.8l1.6 4.5z"/></svg>Gold and tola calculator</a><a class="chip" style="--c1:#F97316;--c2:#C2410C;--fg:#fff" href="discount-gst-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>Discount and sales tax calculator</a><a class="chip" style="--c1:#FDE047;--c2:#EAB308;--fg:#3B2A00" href="electricity-unit-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>Electricity unit calculator</a><a class="chip" style="--c1:#FB923C;--c2:#EA580C;--fg:#fff" href="marla-kanal-converter.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg>Marla and kanal converter</a><a class="chip" style="--c1:#A78BFA;--c2:#7C3AED;--fg:#fff" href="image-compressor.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="12" rx="2"/><circle cx="8" cy="8" r="1.5"/><path d="M21 12l-4.5-4.5L9 15"/><path d="M12 17.5v4M9.5 19.5l2.5 2.5 2.5-2.5"/></svg>Image compressor</a><a class="chip" style="--c1:#F472B6;--c2:#DB2777;--fg:#fff" href="photo-resizer.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5"/></svg>Passport photo resizer</a><a class="chip" style="--c1:#F87171;--c2:#DC2626;--fg:#fff" href="pdf-merge.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h7l4 4v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M15 3v4h4"/><path d="M3 8v11a2 2 0 0 0 2 2h9"/></svg>Merge PDF files</a><a class="chip" style="--c1:#E879F9;--c2:#A21CAF;--fg:#fff" href="pdf-split.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg>Split PDF pages</a><a class="chip" style="--c1:#BEF264;--c2:#65A30D;--fg:#1A2E05" href="images-to-pdf.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><circle cx="10" cy="12" r="1.3"/><path d="M18 18l-3.5-3.5L8 20"/></svg>Photos to PDF</a><a class="chip" style="--c1:#38BDF8;--c2:#0284C7;--fg:#fff" href="data-usage-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a16 16 0 0 1 20 0"/><path d="M5 12.5a11 11 0 0 1 14 0"/><path d="M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg>Data usage and download time</a><a class="chip" style="--c1:#64748B;--c2:#334155;--fg:#fff" href="password-generator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9"/><path d="M16 7l3 3M14 9l2 2"/></svg>Password generator</a><a class="chip" style="--c1:#34D399;--c2:#047857;--fg:#fff" href="word-counter.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></svg>Word counter (English and Urdu)</a><a class="chip" style="--c1:#4B5563;--c2:#111827;--fg:#fff" href="qr-code-generator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h3M20 17v4"/></svg>QR code generator</a><a class="chip" style="--c1:#2DD4BF;--c2:#0F766E;--fg:#fff" href="unit-converter.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg>Unit converter</a><a class="chip" style="--c1:#FB7185;--c2:#BE123C;--fg:#fff" href="bmi-calculator.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 10a4 4 0 0 1 8 0"/><path d="M12 10l2-2"/></svg>BMI calculator</a></div></section></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="cols">
+<div><h4>Calcora</h4><p style="margin:0;max-width:30ch">Free, private tools for everyday life in Pakistan. No sign-up needed.</p></div>
+<div><h4>Tools</h4><ul><li><a href="index.html#cat-money">Money &amp; Tax</a></li><li><a href="index.html#cat-home">Home &amp; Property</a></li><li><a href="index.html#cat-photos">Photos, PDF &amp; Files</a></li></ul></div>
+<div><h4>More tools</h4><ul><li><a href="index.html#cat-study">Study &amp; Dates</a></li><li><a href="index.html#cat-everyday">Text &amp; Everyday</a></li><li><a href="index.html#cat-net">Internet &amp; Security</a></li></ul></div>
+<div><h4>Site</h4><ul><li><a href="about.html">About</a></li><li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+</div>
+<div class="fine">&copy; 2026 Calcora. Results are estimates for planning and are not tax, legal, financial or religious advice.</div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+
+function g(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)?v:0;}
+function pre(){var p=document.getElementById('pre').value;if(p==='c')return;var a=p.split(',');document.getElementById('w1').value=a[0];document.getElementById('w2').value=a[1];document.getElementById('w3').value=a[2];document.getElementById('t3').value=a[3];}
+function c(){
+  var parts=[1,2,3].map(function(i){var t=g('t'+i);return t>0?g('a'+i)/t*100*g('w'+i)/100:0;});
+  var tot=parts[0]+parts[1]+parts[2];
+  document.getElementById('r').textContent=fmt(tot,4)+'%';
+  for(var i=0;i<3;i++)document.getElementById('p'+(i+1)).textContent=fmt(parts[i],4);
+  var ws=g('w1')+g('w2')+g('w3');document.getElementById('ws').textContent=fmt(ws,1)+'%'+(Math.abs(ws-100)>0.01?' (should be 100)':'');
+}
+document.getElementById('pre').addEventListener('input',function(){pre();c();});
+document.querySelectorAll('input').forEach(function(e){e.addEventListener('input',c);});
+pre();c();
+
+</script>
+</body>
+</html>
