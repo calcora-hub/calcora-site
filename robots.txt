@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://calcora-site.zainazam1999.workers.dev/sitemap.xml
